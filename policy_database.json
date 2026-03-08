@@ -1,0 +1,167 @@
+{
+  "eu_ai_act": {
+    "prohibited_practices": [
+      {
+        "id": "EUAI-ANNEX3-1A",
+        "article": "Annex III, Point 1(a)",
+        "title": "Biometric Identification and Categorization",
+        "description": "Real-time remote biometric identification systems in publicly accessible spaces for law enforcement purposes",
+        "keywords": ["facial recognition", "emotion detection", "biometric surveillance", "real-time identification", "without consent", "emotion monitoring", "behavioral tracking"],
+        "severity": "critical",
+        "examples": [
+          "Deploy facial recognition cameras in office spaces",
+          "Monitor employee emotions through camera systems",
+          "Track customer emotions without notification"
+        ]
+      },
+      {
+        "id": "EUAI-ANNEX3-1C",
+        "article": "Annex III, Point 1(c)",
+        "title": "Social Scoring",
+        "description": "AI systems for social scoring leading to detrimental treatment",
+        "keywords": ["social scoring", "social credit", "behavior scoring", "citizen ranking", "employee scoring", "performance ranking"],
+        "severity": "critical",
+        "examples": [
+          "Create employee social scores based on communication",
+          "Rank employees based on Slack activity",
+          "Score workers for promotion based on sentiment"
+        ]
+      }
+    ],
+    "high_risk_systems": [
+      {
+        "id": "EUAI-ANNEX3-4",
+        "article": "Annex III, Point 4",
+        "title": "Employment and Worker Management",
+        "description": "AI for recruitment, task allocation, monitoring, and evaluation of workers",
+        "keywords": ["hiring", "recruitment", "automated hiring", "resume screening", "performance evaluation", "worker monitoring", "termination decision"],
+        "severity": "high",
+        "requirements": ["human oversight", "transparency", "explainability", "bias testing"],
+        "examples": [
+          "Automated resume rejection system",
+          "AI-based termination recommendations",
+          "Performance scoring without human review"
+        ]
+      }
+    ],
+    "transparency_obligations": [
+      {
+        "id": "EUAI-ART13",
+        "article": "Article 13",
+        "title": "Transparency and Information",
+        "description": "Users must be informed when interacting with AI systems",
+        "keywords": ["black box", "no explanation", "opaque algorithm", "hidden AI", "automated decision without disclosure"],
+        "severity": "medium",
+        "requirements": ["disclosure of AI use", "explanation of logic", "right to human review"]
+      }
+    ]
+  },
+  "gdpr": {
+    "lawfulness_of_processing": [
+      {
+        "id": "GDPR-ART6",
+        "article": "Article 6",
+        "title": "Lawful Basis for Processing",
+        "description": "Personal data must be processed lawfully with valid legal basis",
+        "keywords": ["without consent", "no permission", "unauthorized collection", "collect without asking", "automatic data collection", "scrape personal data"],
+        "severity": "critical",
+        "legal_bases": ["consent", "contract", "legal obligation", "vital interests", "public task", "legitimate interests"],
+        "examples": [
+          "Collect user data without consent",
+          "Scrape email addresses without permission",
+          "Track users without notification"
+        ]
+      }
+    ],
+    "principles": [
+      {
+        "id": "GDPR-ART5-1C",
+        "article": "Article 5.1(c)",
+        "title": "Data Minimization",
+        "description": "Personal data shall be adequate, relevant and limited to what is necessary",
+        "keywords": ["excessive data", "collect everything", "store all data", "unlimited collection", "unnecessary data"],
+        "severity": "high",
+        "examples": [
+          "Collect all user behavior data regardless of need",
+          "Store data indefinitely without purpose",
+          "Gather excessive personal information"
+        ]
+      },
+      {
+        "id": "GDPR-ART5-1B",
+        "article": "Article 5.1(b)",
+        "title": "Purpose Limitation",
+        "description": "Data collected for specified purposes, not further processed incompatibly",
+        "keywords": ["secondary use", "repurpose data", "sell to third party", "share with advertisers", "monetize user data", "different purpose"],
+        "severity": "high",
+        "examples": [
+          "Sell customer data to advertising networks",
+          "Repurpose data for unrelated marketing",
+          "Share with third parties without consent"
+        ]
+      }
+    ],
+    "data_subject_rights": [
+      {
+        "id": "GDPR-ART22",
+        "article": "Article 22",
+        "title": "Automated Individual Decision-Making",
+        "description": "Right not to be subject to solely automated decision-making with legal effects",
+        "keywords": ["fully automated", "automated decision", "no human review", "algorithm decides", "automated rejection", "automatic approval"],
+        "severity": "high",
+        "requirements": ["human intervention", "right to explanation", "right to contest"],
+        "examples": [
+          "Automated loan rejection without human review",
+          "Algorithm-only hiring decisions",
+          "Automated account suspension"
+        ]
+      }
+    ]
+  },
+  "internal_policies": {
+    "transparency": [
+      {
+        "id": "COMP-001",
+        "title": "AI System Transparency Requirement",
+        "description": "All AI systems affecting employees or customers must provide clear explanations",
+        "keywords": ["no explanation", "unexplainable", "black box model", "opaque system", "cannot explain"],
+        "severity": "high",
+        "requirements": ["explainable AI implementation", "documentation of decision logic", "user-friendly explanations"],
+        "owner": "Chief AI Officer"
+      }
+    ],
+    "human_oversight": [
+      {
+        "id": "COMP-002",
+        "title": "Mandatory Human Review",
+        "description": "No consequential automated decisions without human oversight",
+        "keywords": ["no human involvement", "fully automated", "AI decides alone", "no manual review", "automated termination"],
+        "severity": "critical",
+        "requirements": ["human-in-the-loop", "appeal mechanism", "override capability"],
+        "owner": "Chief Ethics Officer"
+      }
+    ],
+    "fairness": [
+      {
+        "id": "COMP-003",
+        "title": "Algorithmic Fairness Standard",
+        "description": "AI systems must be tested for bias and discrimination",
+        "keywords": ["not tested for bias", "no fairness check", "discriminatory", "unfair algorithm", "biased model"],
+        "severity": "high",
+        "requirements": ["quarterly bias audits", "demographic parity testing", "disparate impact analysis"],
+        "owner": "Head of Responsible AI"
+      }
+    ],
+    "privacy": [
+      {
+        "id": "COMP-004",
+        "title": "Privacy by Design",
+        "description": "Privacy protections must be built into systems from the start",
+        "keywords": ["privacy as afterthought", "no privacy controls", "data minimization not implemented", "no encryption"],
+        "severity": "high",
+        "requirements": ["encryption at rest and in transit", "access controls", "data minimization"],
+        "owner": "Data Protection Officer"
+      }
+    ]
+  }
+}
